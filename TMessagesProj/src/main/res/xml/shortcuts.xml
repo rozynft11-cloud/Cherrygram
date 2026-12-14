@@ -5,6 +5,18 @@
         <category android:name="uz.unnarsx.cherrygram.SHORTCUT_SHARE" />
     </share-target>
 
+    <capability android:name="actions.intent.GET_MESSAGE">
+        <intent>
+            <url-template android:value="tg://search{?query}" />
+            <parameter
+                android:name="message.description"
+                android:key="query"
+                android:required="true" />
+        </intent>
+        <intent>
+            <url-template android:value="tg://search" />
+        </intent>
+    </capability>
     <capability android:name="actions.intent.GET_THING">
         <intent>
             <url-template android:value="tg://search{?query}" />
