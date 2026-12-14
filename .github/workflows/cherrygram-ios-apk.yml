@@ -48,7 +48,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build Cherrygram APK
-        run: ./gradlew :TMessagesProj_AppStandalone:assembleAfatStandalone -x sendApk --no-daemon --stacktrace --console=plain --max-workers=2
+        shell: bash
+        run: |
+          chmod +x ./gradlew
+          ./gradlew :TMessagesProj_AppStandalone:assembleAfatStandalone -x sendApk --no-daemon --stacktrace --console=plain --max-workers=2
 
       - name: Upload Cherrygram APK
         uses: actions/upload-artifact@v4
