@@ -44,6 +44,11 @@ jobs:
       - name: Prepare CI environment file
         run: cp secrets_for_ci.env.example secrets_for_ci.env
 
+      - name: Generate temporary CI signing key
+        shell: bash
+        run: |
+          keytool -genkeypair -v -keystore Your_Key.jks -storepass Your_Password -keypass Your_Password -alias Your_Alias -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Cherrygram CI, OU=Build, O=Cherrygram, L=CI, S=CI, C=NL"
+
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
