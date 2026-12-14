@@ -13,8 +13,8 @@ public class ThemeColors {
 
     public static final int CHERRYGRAM_COLOR = 0xFFA33156;
 
-    public static final int TELEGRAM_COLOR = 0xFF229AF0;        // -14509328
-    public static final int TELEGRAM_COLOR_TEXT = 0xFF298ACF;   // -14054705
+    public static final int TELEGRAM_COLOR = 0xFF007AFF;        // -14509328
+    public static final int TELEGRAM_COLOR_TEXT = 0xFF007AFF;   // -14054705
     public static final int DEFAULT_BLACK_TEXT = 0xFF1A1D21;   // -15065823
 
     private static SparseArray<String> colorKeysMap;
@@ -38,7 +38,7 @@ public class ThemeColors {
         defaultColors[key_dialogTextLink] = 0xff2678b6;
         defaultColors[key_dialogLinkSelection] = 0x3362a9e3;
         defaultColors[key_dialogTextBlue] = 0xff2f8cc9;
-        defaultColors[key_dialogTextBlue2] = 0xff3a95d5;
+        defaultColors[key_dialogTextBlue2] = 0xff007AFF;
         defaultColors[key_dialogTextBlue4] = 0xff19a7e8;
         defaultColors[key_dialogTextGray] = 0xff348bc1;
         defaultColors[key_dialogTextGray2] = 0xff757575;
@@ -89,14 +89,14 @@ public class ThemeColors {
 
         defaultColors[key_windowBackgroundWhite] = 0xffffffff;
         defaultColors[key_windowBackgroundUnchecked] = 0xff96A2AD;
-        defaultColors[key_windowBackgroundChecked] = 0xff229AF0;
+        defaultColors[key_windowBackgroundChecked] = 0xff007AFF;
         defaultColors[key_windowBackgroundCheckText] = 0xffffffff;
-        defaultColors[key_progressCircle] = 0xff1c93e3;
+        defaultColors[key_progressCircle] = 0xff007AFF;
         defaultColors[key_windowBackgroundWhiteGrayIcon] = 0xff1a1d21;
         defaultColors[key_windowBackgroundWhiteBlueText] = 0xff4092cd;
-        defaultColors[key_windowBackgroundWhiteBlueText2] = 0xff3a95d5;
+        defaultColors[key_windowBackgroundWhiteBlueText2] = 0xff007AFF;
         defaultColors[key_windowBackgroundWhiteBlueText3] = 0xff2678b6;
-        defaultColors[key_windowBackgroundWhiteBlueText4] = 0xff1c93e3;
+        defaultColors[key_windowBackgroundWhiteBlueText4] = 0xff007AFF;
         defaultColors[key_windowBackgroundWhiteBlueText5] = 0xff4c8eca;
         defaultColors[key_windowBackgroundWhiteBlueText6] = 0xff3a8ccf;
         defaultColors[key_windowBackgroundWhiteBlueText7] = 0xff377aae;
@@ -589,7 +589,7 @@ public class ThemeColors {
         defaultColors[key_chat_inQuote] = 0xff459BD8;
         defaultColors[key_chat_outQuote] = 0xff6AB860;
 
-        defaultColors[key_profile_creatorIcon] = 0xff3a95d5;
+        defaultColors[key_profile_creatorIcon] = 0xff007AFF;
         defaultColors[key_profile_actionIcon] = 0xff81868a;
         defaultColors[key_profile_actionBackground] = 0xffffffff;
         defaultColors[key_profile_actionPressedBackground] = 0x121a1d21;
@@ -601,7 +601,7 @@ public class ThemeColors {
         defaultColors[key_chat_tagCreator] = 0xff955CDB;
 
         defaultColors[key_profile_tabText] = 0xff878c90;
-        defaultColors[key_profile_tabSelectedText] = 0xff3a95d5;
+        defaultColors[key_profile_tabSelectedText] = 0xff007AFF;
         defaultColors[key_profile_tabSelectedLine] = 0xff4fa6e9;
         defaultColors[key_profile_tabSelector] = 0x0f000000;
 
